@@ -1,0 +1,110 @@
+{
+  "examples": {
+    "single_item_english": {
+      "status": "success",
+      "data": {
+        "id": "food_001",
+        "title": "Golden Fried Chicken Rice",
+        "description": "<p>A refreshing blend of <b>chicken</b> and soft grain rice with egg that are deep fried into <b>golden perfection</b>. This delicious meal combines the savory taste of tender chicken with the subtle sweetness of egg-fried rice, creating a perfect harmony of flavors that will tantalize your taste buds.</p><br/><p>Each bite offers a <i>crispy texture</i> on the outside while maintaining a <b>juicy and tender</b> interior. Perfect for lunch or dinner, this dish is a <strong>crowd favorite</strong> that never disappoints.</p>",
+        "language": "en",
+        "price": 12.99,
+        "currency": "USD",
+        "created_at": "2025-01-15T10:30:00Z"
+      }
+    },
+    "single_item_chinese": {
+      "status": "success",
+      "data": {
+        "id": "food_002",
+        "title": "鸡肉炒饭",
+        "description": "<p>这是一道令人耳目一新的<b>鸡肉</b>和软糯米饭配鸡蛋的完美组合，经过油炸达到<b>金黄酥脆</b>的完美状态。这道美味的菜肴将嫩滑的鸡肉与蛋炒饭的微妙甜味相结合，创造出完美的<i>风味和谐</i>，让您的味蕾得到极大的满足。</p><br/><p>每一口都能感受到外层的<b>酥脆口感</b>，同时保持内部的<strong>多汁嫩滑</strong>。无论是午餐还是晚餐，这道菜都是一道<b>永不让人失望</b>的受欢迎美食。</p>",
+        "language": "zh",
+        "price": 88.00,
+        "currency": "CNY",
+        "created_at": "2025-01-15T10:35:00Z"
+      }
+    },
+    "single_item_thai": {
+      "status": "success",
+      "data": {
+        "id": "food_003",
+        "title": "ข้าวผัดไก่ทอด",
+        "description": "<p>การผสมผสานที่สดชื่นของ<b>ไก่</b>และข้าวเมล็ดนุ่มกับไข่ที่ทอดจนได้<b>ความสมบูรณ์แบบสีทอง</b> อาหารแสนอร่อยนี้ผสมผสานรสชาติเข้มข้นของไก่นุ่มกับความหวานละมุนของข้าวผัดไข่ สร้างความ<i>กลมกล่อมของรสชาติ</i>ที่จะทำให้ลิ้นของคุณตื่นเต้น</p><br/><p>ทุกคำมี<b>เนื้อสัมผัสที่กรอบ</b>ด้านนอกในขณะที่รักษา<strong>ความนุ่มและชุ่มฉ่ำ</strong>ภายใน เหมาะสำหรับอาหารกลางวันหรืออาหารเย็น จานนี้เป็น<b>เมนูยอดนิยม</b>ที่ไม่เคยทำให้ผิดหวัง</p>",
+        "language": "th",
+        "price": 350.00,
+        "currency": "THB",
+        "created_at": "2025-01-15T10:40:00Z"
+      }
+    },
+    "single_item_arabic": {
+      "status": "success",
+      "data": {
+        "id": "food_004",
+        "title": "أرز بالدجاج المقلي",
+        "description": "<p>مزيج منعش من <b>الدجاج</b> والأرز الحبوب الناعمة مع البيض المقلي إلى <b>الكمال الذهبي</b>. تجمع هذه الوجبة اللذيذة بين المذاق اللذيذ للدجاج الطري والحلاوة الخفية للأرز المقلي بالبيض، مما يخلق <i>تناغماً مثالياً من النكهات</i> التي ستثير براعم التذوق لديك.</p><br/><p>كل قضمة تقدم <b>نسيجاً مقرمشاً</b> من الخارج مع الحفاظ على داخل <strong>عصير وطري</strong>. مثالية للغداء أو العشاء، هذا الطبق هو <b>المفضل</b> الذي لا يخيب الآمال أبداً.</p>",
+        "language": "ar",
+        "price": 45.00,
+        "currency": "AED",
+        "created_at": "2025-01-15T10:45:00Z"
+      }
+    },
+    "single_item_tamil": {
+      "status": "success",
+      "data": {
+        "id": "food_005",
+        "title": "கோழி பொரித்த சாதம்",
+        "description": "<p><b>கோழி</b> மற்றும் முட்டையுடன் கூடிய மென்மையான தானிய அரிசியின் புத்துணர்ச்சியூட்டும் கலவை <b>தங்க நிறத்தில்</b> வறுக்கப்பட்டுள்ளது. இந்த சுவையான உணவு மென்மையான கோழியின் சுவையை முட்டை வறுத்த சாதத்தின் மெல்லிய இனிப்புடன் இணைத்து, உங்கள் சுவை மொட்டுகளை <i>கவர்ந்திழுக்கும்</i> சரியான இணக்கத்தை உருவாக்குகிறது.</p><br/><p>ஒவ்வொரு கடியும் வெளிப்புறத்தில் <b>மொறுமொறுப்பான அமைப்பை</b> வழங்குகிறது, அதே நேரத்தில் உள்ளே <strong>சாறுள்ள மற்றும் மென்மையான</strong> தன்மையை பராமரிக்கிறது. மதிய உணவு அல்லது இரவு உணவிற்கு ஏற்றது, இந்த உணவு ஒருபோதும் <b>ஏமாற்றமளிக்காத பிரபலமானது</b>.</p>",
+        "language": "ta",
+        "price": 450.00,
+        "currency": "INR",
+        "created_at": "2025-01-15T10:50:00Z"
+      }
+    },
+    "multiple_items_list": {
+      "status": "success",
+      "data": [
+        {
+          "id": "food_001",
+          "title": "Golden Fried Chicken Rice",
+          "description": "<p>A refreshing blend of <b>chicken</b> and soft grain rice with egg that are deep fried into <b>golden perfection</b>.</p>",
+          "language": "en",
+          "price": 12.99
+        },
+        {
+          "id": "food_002",
+          "title": "鸡肉炒饭",
+          "description": "<p>这是一道令人耳目一新的<b>鸡肉</b>和软糯米饭配鸡蛋的完美组合。</p>",
+          "language": "zh",
+          "price": 88.00
+        },
+        {
+          "id": "food_003",
+          "title": "ข้าวผัดไก่ทอด",
+          "description": "<p>การผสมผสานที่สดชื่นของ<b>ไก่</b>และข้าวเมล็ดนุ่มกับไข่。</p>",
+          "language": "th",
+          "price": 350.00
+        }
+      ],
+      "total": 3,
+      "page": 1,
+      "per_page": 10
+    },
+    "complex_html_example": {
+      "status": "success",
+      "data": {
+        "id": "food_999",
+        "title": "Premium Special Dish",
+        "description": "<p>This is a <b>special dish</b> that features <i>multiple ingredients</i> carefully selected for <u>maximum flavor</u>.</p><br/><p>The preparation involves <strong>three key steps</strong>:</p><br/><p>1. <b>Marinating</b> the chicken with <i>secret spices</i> for <u>24 hours</u></p><p>2. <b>Cooking</b> at the <u>perfect temperature</u> of <strong>180°C</strong></p><p>3. <b>Serving</b> with <i>fresh garnishes</i> and <em>aromatic herbs</em></p><br/><p>The result is a dish that is <strong>absolutely delicious</strong> and <em>memorable</em>!</p><br/><p>Try it today and experience the <b><i>ultimate dining experience</i></b>!</p>",
+        "language": "en",
+        "price": 29.99,
+        "currency": "USD"
+      }
+    },
+    "error_response": {
+      "status": "error",
+      "message": "Content not found",
+      "code": 404,
+      "timestamp": "2025-01-15T11:00:00Z"
+    }
+  }
+}
